@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09070d">
+  <title>IHAX — Bio Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">I</span><span>IH<span class="purple">AX</span></span></a>
+    <nav class="desktop-nav"><a href="#about">Giới thiệu</a><a href="#gaming">Gaming</a><a href="#music">Âm nhạc</a><a href="#contact">Liên hệ</a></nav>
+    <div class="top-actions"><button class="settings-btn" id="settingsBtn">⚙ Tùy chỉnh</button><button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰</button></div>
+  </header>
+  <nav class="mobile-menu" id="mobileMenu"><a href="#about">Giới thiệu</a><a href="#gaming">Gaming</a><a href="#music">Âm nhạc</a><a href="#contact">Liên hệ</a><button class="settings-btn" id="settingsMobile">⚙ Tùy chỉnh giao diện</button></nav>
+
+  <main>
+    <section class="profile-shell" id="about">
+      <div class="rank-row"><span class="rank active">✦ #IHAX</span><span class="rank">CREATOR</span><span class="rank">GAMER</span></div>
+      <article class="profile-card">
+        <div class="cover" id="coverLayer"></div>
+        <div class="profile-content">
+          <div class="avatar-wrap"><img class="avatar" id="avatarImage" src="assets/avatar.jpg" alt="Ảnh đại diện IHAX" onerror="this.style.display='none';document.getElementById('avatarFallback').style.display='grid'"><span class="avatar-fallback" id="avatarFallback">I</span></div>
+          <p class="eyebrow">PERSONAL PROFILE</p>
+          <h1>IHAX <span class="diamond">◇</span></h1>
+          <p class="handle">@ihax</p>
+          <div class="icon-pills"><span>♛</span><span>◇</span><span>⌁</span><span>⌖</span><span>✧</span></div>
+          <p class="bio">Welcome to my little world.<br>Gaming • Music • Creativity</p>
+          <div class="status-card" id="gaming"><div class="status-avatar">🎮</div><div class="status-copy"><strong>IHAX</strong><span>Đang hoạt động</span><em>🎮 Playing Free Fire</em></div><span class="online-dot"></span></div>
+          <div class="music-card" id="music">
+            <img id="musicCover" src="assets/music-cover.jpg" alt="Ảnh bìa nhạc" onerror="this.style.display='none'">
+            <div class="track"><strong id="trackName">Your favorite song</strong><span>IHAX • Now playing</span></div>
+            <button class="play-btn" id="playBtn" aria-label="Phát nhạc">▶</button>
+            <audio id="audio" src="assets/song.mp3" preload="none"></audio>
+          </div>
+          <div class="socials" id="contact">
+            <a href="https://discord.com/" target="_blank" rel="noreferrer" aria-label="Discord" title="Discord">◉</a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noreferrer" aria-label="TikTok" title="TikTok">♪</a>
+            <a href="https://www.roblox.com/" target="_blank" rel="noreferrer" aria-label="Roblox" title="Roblox">◇</a>
+            <a href="https://t.me/" target="_blank" rel="noreferrer" aria-label="Telegram" title="Telegram">➤</a>
+          </div>
+          <div class="card-footer"><span>◉ <b id="views">001</b> visits</span><a href="#contact">Kết nối với mình ↗</a></div>
+        </div>
+      </article>
+    </section>
+    <section class="below"><p class="eyebrow">DISCOVER MY WORLD</p><h2>Một chút về <span class="purple">IHAX</span></h2><p class="sub">Không gian cá nhân của mình — nơi lưu giữ game, âm nhạc và những điều mình yêu thích.</p>
+      <div class="feature-grid"><a class="feature" href="#gaming"><span>🎮</span><strong>Gaming</strong><small>My games & moments</small></a><a class="feature" href="#music"><span>♫</span><strong>Music</strong><small>Listen with me</small></a><a class="feature" href="#contact"><span>✉</span><strong>Contact</strong><small>Let's connect</small></a></div>
+    </section>
+  </main>
+  <footer>© 2026 IHAX. Made with <span class="purple">♥</span></footer>
+
+  <div class="modal-backdrop" id="settingsModal" aria-hidden="true">
+    <section class="settings-panel" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="settings-head"><div><p class="eyebrow">PERSONALIZE</p><h2 id="settingsTitle">Tùy chỉnh website</h2></div><button id="closeSettings" class="close-btn" aria-label="Đóng">×</button></div>
+      <p class="settings-note">Chọn ảnh và font để xem thử ngay. Các lựa chọn được lưu trên trình duyệt của thiết bị này.</p>
+      <label class="field-label" for="fontSelect">Kiểu font chữ</label>
+      <select id="fontSelect"><option value="Be Vietnam Pro">Be Vietnam Pro</option><option value="Space Grotesk">Space Grotesk</option><option value="Orbitron">Orbitron</option><option value="Montserrat">Montserrat</option><option value="Roboto Mono">Roboto Mono</option></select>
+      <div class="upload-grid">
+        <label class="upload-field"><span>Ảnh nền toàn trang</span><small>JPG / PNG / WEBP</small><input type="file" id="backgroundUpload" accept="image/*"><b>＋ Chọn ảnh nền</b></label>
+        <label class="upload-field"><span>Ảnh bìa hồ sơ</span><small>JPG / PNG / WEBP</small><input type="file" id="coverUpload" accept="image/*"><b>＋ Chọn ảnh bìa</b></label>
+        <label class="upload-field"><span>Avatar chính</span><small>Ảnh vuông sẽ đẹp nhất</small><input type="file" id="avatarUpload" accept="image/*"><b>＋ Chọn avatar</b></label>
+        <label class="upload-field"><span>Logo / ảnh bìa nhạc</span><small>Ảnh vuông</small><input type="file" id="musicCoverUpload" accept="image/*"><b>＋ Chọn ảnh nhạc</b></label>
+        <label class="upload-field full"><span>File nhạc</span><small>MP3, WAV hoặc audio tương thích</small><input type="file" id="musicUpload" accept="audio/*"><b>＋ Chọn file nhạc</b></label>
+      </div>
+      <label class="field-label" for="songTitle">Tên bài nhạc hiển thị</label><input class="text-input" id="songTitle" type="text" placeholder="Tên bài hát">
+      <div class="settings-divider"></div>
+      <p class="field-label">Đường dẫn mạng xã hội</p>
+      <label class="url-field">Discord<input id="discordUrl" type="url" placeholder="https://discord.com/users/..."></label>
+      <label class="url-field">TikTok<input id="tiktokUrl" type="url" placeholder="https://www.tiktok.com/@..."></label>
+      <label class="url-field">Roblox<input id="robloxUrl" type="url" placeholder="https://www.roblox.com/users/..."></label>
+      <label class="url-field">Telegram<input id="telegramUrl" type="url" placeholder="https://t.me/..."></label>
+      <div class="settings-actions"><button id="resetSettings" class="reset-btn">Khôi phục mặc định</button><button id="saveSettings" class="save-btn">Lưu tùy chỉnh</button></div>
+      <p class="settings-footnote">Lưu ý: phần tùy chỉnh này lưu trên trình duyệt hiện tại; để mọi người cùng thấy ảnh/nhạc sau khi đăng web, cần đưa các file vào thư mục website rồi triển khai lại.</p>
+    </section>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
